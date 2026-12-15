@@ -1,6 +1,6 @@
 # Creative Strategist Brain
 
-35 plain-language notes on making and judging ads for an ecommerce store. They are written for you, a small store owner running your own Meta ads on about $10 to $50 a day, and for the AI assistant that reads them on your behalf.
+35 plain-language notes on making and judging ads for an ecommerce store, plus two ready-made skills: one that makes image ads and one that builds landing pages. They are written for you, a small store owner running your own Meta ads on about $10 to $50 a day, and for the AI assistant that reads them on your behalf.
 
 Put these notes in your AI brain (the folder of files your AI reads before it works). When you ask for hooks (the opening lines of an ad), a script, or a review of your ad account, the AI then works from a method instead of giving you a generic answer.
 
@@ -12,7 +12,9 @@ Put these notes in your AI brain (the folder of files your AI reads before it wo
 - Every example ad, hook, and customer line is made up to show the idea, and is marked *illustrative*. None of them is a real result.
 - The note on AI people in ads is general information, not legal advice.
 
-## How to add them to your brain
+## How to add the notes to your brain
+
+This part is for the notes in `knowledge/` only. Don't let your AI rewrite or merge the files in `skills/`. Those get installed whole, with the prompt under "The skills".
 
 1. Download this folder, or give your AI the link to it.
 2. Paste this to your AI:
@@ -30,6 +32,49 @@ Start with which-note-to-read.md, and tell me which notes you changed and how.
 3. Before any ad task, tell your AI: "Read `which-note-to-read.md` first and open the notes it points to."
 
 You do not need ad data to start. Each note says what to export or paste if you have it, and what to do if you have none.
+
+## The skills
+
+A skill is a saved recipe your AI follows the same way every time. Both are in `skills/`. The skills only hold the method. Everything about your brand comes from your own brain files.
+
+| Skill | What it does | Say this to start it |
+|---|---|---|
+| `static-ads` | Rebuilds proven image ads from your swipe file (your folder of ads that work for other brands) for your own product. One ad first, then ten at a time. | "Make me an ad from my swipe file" |
+| `landing-page` | Builds a landing page that matches your ad, as HTML (the page's code) to paste into your page builder (the app you build store pages with, such as GemPages) | "Build me a landing page for this ad" |
+
+### How to add them
+
+Open your AI in your brain folder and paste this:
+
+```
+Install the two skills from https://github.com/mirellamlajos/creative-strategist-brain
+(skills/static-ads and skills/landing-page) in this brain.
+
+1. Read every file in both folders and tell me in plain words what each skill does.
+2. Wait for my OK. Then copy both folders into the place this tool loads skills from
+   for this project (in Claude Code, that is .claude/skills/). Keep SKILL.md and
+   my-rules.md together in each folder.
+   If I already have a skill with the same name, show me both and ask which to keep.
+   Never overwrite a my-rules.md that has my feedback in it.
+3. Check that the brain files each skill reads exist here. List any that are missing
+   or still empty, and tell me which one to fill first.
+4. Fill in the settings in each my-rules.md from what my brain already knows. Ask me for
+   the rest, and save my answers.
+```
+
+Then open a new chat in the same folder, so your AI picks up the new skills.
+
+### What you need first
+
+- Your research: avatars (the types of people who buy from you), voice of customer (your customers' exact words), and a message map (what to say to your buyer at each stage of awareness).
+- Your product, price and offer written down, and clear photos of the real product.
+- A swipe file you put together yourself: a few winning ads, all from the same funnel stage (how close the buyer is to buying: top is far away, middle is comparing, bottom is ready for an offer), and two or three landing pages that work.
+
+The skills stop and tell you if something is missing. They do not fill the gap with a guess.
+
+### How they get better
+
+Give feedback the way you would to a new designer on their first day: what you like, what you don't, and why. The skill saves each correction in its `my-rules.md` and uses it next time. Not every ad will be usable, so you still pick what runs.
 
 ## The notes
 
